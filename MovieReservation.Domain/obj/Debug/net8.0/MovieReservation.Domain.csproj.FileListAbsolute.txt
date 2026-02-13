@@ -1,0 +1,13 @@
+C:\Backend\MovieReservation\MovieReservation.Domain\bin\Debug\net8.0\MovieReservation.Domain.deps.json
+C:\Backend\MovieReservation\MovieReservation.Domain\bin\Debug\net8.0\MovieReservation.Domain.dll
+C:\Backend\MovieReservation\MovieReservation.Domain\bin\Debug\net8.0\MovieReservation.Domain.pdb
+C:\Backend\MovieReservation\MovieReservation.Domain\obj\Debug\net8.0\MovieReservation.Domain.csproj.AssemblyReference.cache
+C:\Backend\MovieReservation\MovieReservation.Domain\obj\Debug\net8.0\MovieReservation.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Backend\MovieReservation\MovieReservation.Domain\obj\Debug\net8.0\MovieReservation.Domain.AssemblyInfoInputs.cache
+C:\Backend\MovieReservation\MovieReservation.Domain\obj\Debug\net8.0\MovieReservation.Domain.AssemblyInfo.cs
+C:\Backend\MovieReservation\MovieReservation.Domain\obj\Debug\net8.0\MovieReservation.Domain.csproj.CoreCompileInputs.cache
+C:\Backend\MovieReservation\MovieReservation.Domain\obj\Debug\net8.0\MovieReservation.Domain.sourcelink.json
+C:\Backend\MovieReservation\MovieReservation.Domain\obj\Debug\net8.0\MovieReservation.Domain.dll
+C:\Backend\MovieReservation\MovieReservation.Domain\obj\Debug\net8.0\refint\MovieReservation.Domain.dll
+C:\Backend\MovieReservation\MovieReservation.Domain\obj\Debug\net8.0\MovieReservation.Domain.pdb
+C:\Backend\MovieReservation\MovieReservation.Domain\obj\Debug\net8.0\ref\MovieReservation.Domain.dll

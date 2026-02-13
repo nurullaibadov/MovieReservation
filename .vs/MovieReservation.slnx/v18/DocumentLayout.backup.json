@@ -1,7 +1,456 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Backend\\MovieReservation\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|c:\\backend\\moviereservation\\moviereservation.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|solutionrelative:moviereservation.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|c:\\backend\\moviereservation\\moviereservation.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|solutionrelative:moviereservation.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\migrations\\20260213155216_addallthings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\migrations\\20260213155216_addallthings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\moviereservation.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\moviereservation.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|c:\\backend\\moviereservation\\moviereservation.api\\moviereservation.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|solutionrelative:moviereservation.api\\moviereservation.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|c:\\backend\\moviereservation\\moviereservation.api\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|solutionrelative:moviereservation.api\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|c:\\backend\\moviereservation\\moviereservation.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|solutionrelative:moviereservation.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|c:\\backend\\moviereservation\\moviereservation.api\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|solutionrelative:moviereservation.api\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|c:\\backend\\moviereservation\\moviereservation.api\\controllers\\showtimescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|solutionrelative:moviereservation.api\\controllers\\showtimescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|c:\\backend\\moviereservation\\moviereservation.api\\controllers\\theaterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|solutionrelative:moviereservation.api\\controllers\\theaterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|c:\\backend\\moviereservation\\moviereservation.api\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|solutionrelative:moviereservation.api\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|c:\\backend\\moviereservation\\moviereservation.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ACA546D-37C4-D3A3-3D89-1BCF1F67F011}|MovieReservation.API\\MovieReservation.API.csproj|solutionrelative:moviereservation.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\services\\showtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\services\\showtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\services\\theaterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\services\\theaterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\services\\emailservice\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\services\\emailservice\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\services\\tokenservice\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\services\\tokenservice\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\bookingseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\bookingseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\showtimeseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\showtimeseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\showtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\showtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\seatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\seatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\hallrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\hallrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\theaterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\theaterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\configurations\\paymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\configurations\\paymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\configurations\\bookingseatconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\configurations\\bookingseatconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\configurations\\bookingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\configurations\\bookingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\configurations\\showtimeseatconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\configurations\\showtimeseatconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\configurations\\showtimeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\configurations\\showtimeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\configurations\\seatconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\configurations\\seatconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\configurations\\hallconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\configurations\\hallconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\configurations\\theaterconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\configurations\\theaterconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\configurations\\movieconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\configurations\\movieconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|c:\\backend\\moviereservation\\moviereservation.infrastructure\\data\\configurations\\applicationuserconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB7DA9A9-B202-B57B-68C6-A25D4BA208D9}|MovieReservation.Infrastructure\\MovieReservation.Infrastructure.csproj|solutionrelative:moviereservation.infrastructure\\data\\configurations\\applicationuserconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\booking\\bookingdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\booking\\bookingdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\services\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\services\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\movie\\moviedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\movie\\moviedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\services\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\services\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\services\\ishowtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\services\\ishowtimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\services\\itheaterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\services\\itheaterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\services\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\services\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\validators\\createbookingdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\validators\\createbookingdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\validators\\createmoviedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\validators\\createmoviedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\validators\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\validators\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\payment\\processpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\payment\\processpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\payment\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\payment\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\booking\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\booking\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\booking\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\booking\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\showtime\\seatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\showtime\\seatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\showtime\\showtimedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\showtime\\showtimedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\showtime\\updateshowtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\showtime\\updateshowtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\showtime\\createshowtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\showtime\\createshowtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\showtime\\showtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\showtime\\showtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\theater\\theaterdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\theater\\theaterdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\theater\\updatetheaterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\theater\\updatetheaterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\theater\\createtheaterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\theater\\createtheaterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\theater\\theaterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\theater\\theaterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\movie\\updatemoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\movie\\updatemoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\movie\\createmoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\movie\\createmoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\movie\\moviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\movie\\moviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\auth\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\auth\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\auth\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\auth\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\auth\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\auth\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\auth\\refreshtokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\auth\\refreshtokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\dtos\\common\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\dtos\\common\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\ibookingseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\ibookingseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\ishowtimeseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\ishowtimeseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\ishowtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\ishowtimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\iseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\iseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\ihallrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\ihallrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\itheaterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\itheaterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|c:\\backend\\moviereservation\\moviereservation.application\\interfaces\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB050C7C-CDA9-416D-F5E2-D525EC5687E6}|MovieReservation.Application\\MovieReservation.Application.csproj|solutionrelative:moviereservation.application\\interfaces\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\entities\\bookingseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\entities\\bookingseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\entities\\showtimeseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\entities\\showtimeseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\entities\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\entities\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\entities\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\entities\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\entities\\hall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\entities\\hall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\entities\\theater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\entities\\theater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\entities\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\entities\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\enums\\seatstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\enums\\seatstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\enums\\bookingstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\enums\\bookingstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\enums\\moviestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\enums\\moviestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|c:\\backend\\moviereservation\\moviereservation.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B81A19-2502-20F0-6424-08194B52E1AE}|MovieReservation.Domain\\MovieReservation.Domain.csproj|solutionrelative:moviereservation.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +458,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -18,6 +467,1462 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260213155216_addallthings.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Migrations\\20260213155216_addallthings.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Migrations\\20260213155216_addallthings.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Migrations\\20260213155216_addallthings.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Migrations\\20260213155216_addallthings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:52:22.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MovieReservation.Application",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\MovieReservation.Application.csproj",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\MovieReservation.Application.csproj",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\MovieReservation.Application.csproj",
+              "RelativeToolTip": "MovieReservation.Application\\MovieReservation.Application.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-13T15:47:36.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.API\\appsettings.json",
+              "RelativeDocumentMoniker": "MovieReservation.API\\appsettings.json",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.API\\appsettings.json",
+              "RelativeToolTip": "MovieReservation.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-13T15:24:37.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Program.cs",
+              "RelativeDocumentMoniker": "MovieReservation.API\\Program.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Program.cs",
+              "RelativeToolTip": "MovieReservation.API\\Program.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAQwF0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:23:12.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MovieReservation.API",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.API\\MovieReservation.API.csproj",
+              "RelativeDocumentMoniker": "MovieReservation.API\\MovieReservation.API.csproj",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.API\\MovieReservation.API.csproj",
+              "RelativeToolTip": "MovieReservation.API\\MovieReservation.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-13T15:37:44.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:17:43.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "MovieReservation.API\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "MovieReservation.API\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:30:54.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\SeedData.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\SeedData.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\SeedData.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAQwMoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:31:45.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "MovieReservation.API\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "MovieReservation.API\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:30:13.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "MovieReservation.API\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "MovieReservation.API\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvwsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:29:32.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ShowTimesController.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\ShowTimesController.cs",
+              "RelativeDocumentMoniker": "MovieReservation.API\\Controllers\\ShowTimesController.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\ShowTimesController.cs",
+              "RelativeToolTip": "MovieReservation.API\\Controllers\\ShowTimesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:28:54.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TheatersController.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\TheatersController.cs",
+              "RelativeDocumentMoniker": "MovieReservation.API\\Controllers\\TheatersController.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\TheatersController.cs",
+              "RelativeToolTip": "MovieReservation.API\\Controllers\\TheatersController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAQwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:28:03.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "MovieReservation.API\\Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "MovieReservation.API\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAQwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:27:37.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "MovieReservation.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "MovieReservation.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:26:54.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:22:34.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Services\\PaymentService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\PaymentService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Services\\PaymentService.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAQwMEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:21:55.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Services\\BookingService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\BookingService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Services\\BookingService.cs",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAAwBMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:21:26.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ShowTimeService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\ShowTimeService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Services\\ShowTimeService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\ShowTimeService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Services\\ShowTimeService.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAAANEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:20:54.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TheaterService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\TheaterService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Services\\TheaterService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\TheaterService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Services\\TheaterService.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAQwHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:20:14.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\MovieService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Services\\MovieService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Services\\MovieService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Services\\MovieService.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAAAK8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:19:46.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Services\\EmailService\\EmailService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Services\\EmailService\\EmailService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Services\\EmailService\\EmailService.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Services\\EmailService\\EmailService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAIA+wBEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:13:59.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Services\\TokenService\\TokenService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Services\\TokenService\\TokenService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Services\\TokenService\\TokenService.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Services\\TokenService\\TokenService.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAvwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:05:23.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:04:21.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAYwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:03:57.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookingSeatRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\BookingSeatRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\BookingSeatRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\BookingSeatRepository.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\BookingSeatRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:03:38.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\BookingRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\BookingRepository.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\BookingRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:03:03.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ShowTimeSeatRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\ShowTimeSeatRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\ShowTimeSeatRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\ShowTimeSeatRepository.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\ShowTimeSeatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:02:30.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ShowTimeRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\ShowTimeRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\ShowTimeRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\ShowTimeRepository.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\ShowTimeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:01:59.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SeatRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\SeatRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\SeatRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\SeatRepository.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\SeatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:01:35.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HallRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\HallRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\HallRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\HallRepository.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\HallRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:01:05.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TheaterRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\TheaterRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\TheaterRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\TheaterRepository.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\TheaterRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAzwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:00:25.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MovieRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\MovieRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\MovieRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\MovieRepository.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\MovieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:59:56.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAQwDkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:59:06.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PaymentConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\PaymentConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Configurations\\PaymentConfiguration.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\PaymentConfiguration.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Configurations\\PaymentConfiguration.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:58:15.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BookingSeatConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\BookingSeatConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Configurations\\BookingSeatConfiguration.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\BookingSeatConfiguration.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Configurations\\BookingSeatConfiguration.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:57:53.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BookingConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\BookingConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Configurations\\BookingConfiguration.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\BookingConfiguration.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Configurations\\BookingConfiguration.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:57:20.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ShowTimeSeatConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\ShowTimeSeatConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Configurations\\ShowTimeSeatConfiguration.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\ShowTimeSeatConfiguration.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Configurations\\ShowTimeSeatConfiguration.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:56:57.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ShowTimeConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\ShowTimeConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Configurations\\ShowTimeConfiguration.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\ShowTimeConfiguration.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Configurations\\ShowTimeConfiguration.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:56:34.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SeatConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\SeatConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Configurations\\SeatConfiguration.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\SeatConfiguration.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Configurations\\SeatConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:55:47.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Context\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Context\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Context\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Context\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAjwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:50:00.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HallConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\HallConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Configurations\\HallConfiguration.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\HallConfiguration.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Configurations\\HallConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:54:54.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TheaterConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\TheaterConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Configurations\\TheaterConfiguration.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\TheaterConfiguration.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Configurations\\TheaterConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:54:27.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MovieConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\MovieConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Configurations\\MovieConfiguration.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\MovieConfiguration.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Configurations\\MovieConfiguration.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:53:52.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ApplicationUserConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\ApplicationUserConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Infrastructure\\Data\\Configurations\\ApplicationUserConfiguration.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Infrastructure\\Data\\Configurations\\ApplicationUserConfiguration.cs",
+              "RelativeToolTip": "MovieReservation.Infrastructure\\Data\\Configurations\\ApplicationUserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:53:01.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IMovieService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IMovieService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Services\\IMovieService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IMovieService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Services\\IMovieService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAIA/wBIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:21:51.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "MovieDetailsDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Movie\\MovieDetailsDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Movie\\MovieDetailsDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Movie\\MovieDetailsDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Movie\\MovieDetailsDto.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAIA5wBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:37:55.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAIA+wAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:23:20.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "BookingDetailsDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Booking\\BookingDetailsDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Booking\\BookingDetailsDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Booking\\BookingDetailsDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Booking\\BookingDetailsDto.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAIA/wB8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:44:39.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAASwAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:20:38.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IShowTimeService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IShowTimeService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Services\\IShowTimeService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IShowTimeService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Services\\IShowTimeService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA/wBEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:22:32.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ITheaterService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\ITheaterService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Services\\ITheaterService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\ITheaterService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Services\\ITheaterService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIA9wBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:22:14.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IBookingService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Services\\IBookingService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IBookingService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Services\\IBookingService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA4wA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:22:54.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CreateBookingDtoValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Validators\\CreateBookingDtoValidator.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Validators\\CreateBookingDtoValidator.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Validators\\CreateBookingDtoValidator.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Validators\\CreateBookingDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:49:12.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CreateMovieDtoValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Validators\\CreateMovieDtoValidator.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Validators\\CreateMovieDtoValidator.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Validators\\CreateMovieDtoValidator.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Validators\\CreateMovieDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:48:51.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "RegisterDtoValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Validators\\RegisterDtoValidator.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Validators\\RegisterDtoValidator.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Validators\\RegisterDtoValidator.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Validators\\RegisterDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:48:24.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Exceptions\\ValidationException.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:47:44.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UnauthorizedException.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Exceptions\\UnauthorizedException.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Exceptions\\UnauthorizedException.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Exceptions\\UnauthorizedException.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Exceptions\\UnauthorizedException.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:47:25.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "BadRequestException.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Exceptions\\BadRequestException.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Exceptions\\BadRequestException.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Exceptions\\BadRequestException.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Exceptions\\BadRequestException.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:46:58.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:46:36.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ProcessPaymentDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Payment\\ProcessPaymentDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Payment\\ProcessPaymentDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Payment\\ProcessPaymentDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Payment\\ProcessPaymentDto.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:45:55.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Payment\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Payment\\PaymentDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Payment\\PaymentDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Payment\\PaymentDto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:45:25.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "CreateBookingDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Booking\\CreateBookingDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Booking\\CreateBookingDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Booking\\CreateBookingDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Booking\\CreateBookingDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:44:14.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "BookingDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Booking\\BookingDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Booking\\BookingDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Booking\\BookingDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Booking\\BookingDto.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:43:55.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "SeatDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\ShowTime\\SeatDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\ShowTime\\SeatDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\ShowTime\\SeatDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\ShowTime\\SeatDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:43:24.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ShowTimeDetailsDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\ShowTime\\ShowTimeDetailsDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\ShowTime\\ShowTimeDetailsDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\ShowTime\\ShowTimeDetailsDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\ShowTime\\ShowTimeDetailsDto.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:42:53.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "UpdateShowTimeDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\ShowTime\\UpdateShowTimeDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\ShowTime\\UpdateShowTimeDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\ShowTime\\UpdateShowTimeDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\ShowTime\\UpdateShowTimeDto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:42:34.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CreateShowTimeDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\ShowTime\\CreateShowTimeDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\ShowTime\\CreateShowTimeDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\ShowTime\\CreateShowTimeDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\ShowTime\\CreateShowTimeDto.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:42:04.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ShowTimeDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\ShowTime\\ShowTimeDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\ShowTime\\ShowTimeDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\ShowTime\\ShowTimeDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\ShowTime\\ShowTimeDto.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:41:45.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "TheaterDetailsDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Theater\\TheaterDetailsDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Theater\\TheaterDetailsDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Theater\\TheaterDetailsDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Theater\\TheaterDetailsDto.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:40:32.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "UpdateTheaterDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Theater\\UpdateTheaterDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Theater\\UpdateTheaterDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Theater\\UpdateTheaterDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Theater\\UpdateTheaterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:39:52.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "CreateTheaterDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Theater\\CreateTheaterDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Theater\\CreateTheaterDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Theater\\CreateTheaterDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Theater\\CreateTheaterDto.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAgwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:39:31.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "TheaterDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Theater\\TheaterDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Theater\\TheaterDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Theater\\TheaterDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Theater\\TheaterDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA7wBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:39:14.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "UpdateMovieDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Movie\\UpdateMovieDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Movie\\UpdateMovieDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Movie\\UpdateMovieDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Movie\\UpdateMovieDto.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:37:26.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "CreateMovieDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Movie\\CreateMovieDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Movie\\CreateMovieDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Movie\\CreateMovieDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Movie\\CreateMovieDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:36:55.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "MovieDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Movie\\MovieDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Movie\\MovieDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Movie\\MovieDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Movie\\MovieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:28:33.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ChangePasswordDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\ChangePasswordDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Auth\\ChangePasswordDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\ChangePasswordDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Auth\\ChangePasswordDto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:27:59.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ResetPasswordDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\ResetPasswordDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Auth\\ResetPasswordDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\ResetPasswordDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Auth\\ResetPasswordDto.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:27:37.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "ForgotPasswordDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\ForgotPasswordDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Auth\\ForgotPasswordDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\ForgotPasswordDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Auth\\ForgotPasswordDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:27:15.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "RefreshTokenDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\RefreshTokenDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Auth\\RefreshTokenDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\RefreshTokenDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Auth\\RefreshTokenDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:26:51.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:26:12.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:25:39.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:24:59.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Common\\PagedResult.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Common\\PagedResult.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Common\\PagedResult.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Common\\PagedResult.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA1wBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:24:20.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "ServiceResponse.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Common\\ServiceResponse.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\DTOs\\Common\\ServiceResponse.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\DTOs\\Common\\ServiceResponse.cs",
+              "RelativeToolTip": "MovieReservation.Application\\DTOs\\Common\\ServiceResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:23:57.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Services\\IEmailService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\IEmailService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Services\\IEmailService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:21:25.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Services\\ITokenService.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Services\\ITokenService.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Services\\ITokenService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:21:01.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:17:45.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:17:14.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "IBookingSeatRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IBookingSeatRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\IBookingSeatRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IBookingSeatRepository.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\IBookingSeatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:16:52.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\IBookingRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:16:28.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "IShowTimeSeatRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IShowTimeSeatRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\IShowTimeSeatRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IShowTimeSeatRepository.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\IShowTimeSeatRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:16:14.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "IShowTimeRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IShowTimeRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\IShowTimeRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IShowTimeRepository.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\IShowTimeRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:15:58.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "ISeatRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:15:42.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "IHallRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IHallRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\IHallRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IHallRepository.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\IHallRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:15:27.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "ITheaterRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\ITheaterRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\ITheaterRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\ITheaterRepository.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\ITheaterRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:15:05.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "IMovieRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IMovieRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\IMovieRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IMovieRepository.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\IMovieRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:14:33.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "RelativeToolTip": "MovieReservation.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA7wBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:14:05.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Entities\\Payment.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Payment.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:13:02.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "BookingSeat.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\BookingSeat.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Entities\\BookingSeat.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\BookingSeat.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Entities\\BookingSeat.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:12:42.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Booking.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Entities\\Booking.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Booking.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Entities\\Booking.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:12:22.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "ShowTimeSeat.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\ShowTimeSeat.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Entities\\ShowTimeSeat.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\ShowTimeSeat.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Entities\\ShowTimeSeat.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:12:03.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "ShowTime.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\ShowTime.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Entities\\ShowTime.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\ShowTime.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Entities\\ShowTime.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA/wBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:11:40.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Seat.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Entities\\Seat.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Seat.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Entities\\Seat.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:11:08.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "Hall.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Hall.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Entities\\Hall.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Hall.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Entities\\Hall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:08:24.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "Theater.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Theater.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Entities\\Theater.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Theater.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Entities\\Theater.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:08:04.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Movie.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Entities\\Movie.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\Movie.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Entities\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:07:38.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Entities\\ApplicationUser.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Entities\\ApplicationUser.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Entities\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:07:15.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Enums\\PaymentStatus.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:06:29.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "SeatStatus.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Enums\\SeatStatus.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Enums\\SeatStatus.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Enums\\SeatStatus.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Enums\\SeatStatus.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:06:06.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "BookingStatus.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Enums\\BookingStatus.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Enums\\BookingStatus.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Enums\\BookingStatus.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Enums\\BookingStatus.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:05:46.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "MovieStatus.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Enums\\MovieStatus.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Enums\\MovieStatus.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Enums\\MovieStatus.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Enums\\MovieStatus.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:05:27.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "MovieReservation.Domain\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Backend\\MovieReservation\\MovieReservation.Domain\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "MovieReservation.Domain\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:04:25.528Z",
+              "EditorCaption": ""
             }
           ]
         }

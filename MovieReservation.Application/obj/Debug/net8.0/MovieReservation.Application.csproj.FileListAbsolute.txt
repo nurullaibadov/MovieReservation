@@ -1,0 +1,16 @@
+C:\Backend\MovieReservation\MovieReservation.Application\bin\Debug\net8.0\MovieReservation.Application.deps.json
+C:\Backend\MovieReservation\MovieReservation.Application\bin\Debug\net8.0\MovieReservation.Application.dll
+C:\Backend\MovieReservation\MovieReservation.Application\bin\Debug\net8.0\MovieReservation.Application.pdb
+C:\Backend\MovieReservation\MovieReservation.Application\bin\Debug\net8.0\MovieReservation.Domain.dll
+C:\Backend\MovieReservation\MovieReservation.Application\bin\Debug\net8.0\MovieReservation.Domain.pdb
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\MovieReservation.Application.csproj.AssemblyReference.cache
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\MovieReservation.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\MovieReservation.Application.AssemblyInfoInputs.cache
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\MovieReservation.Application.AssemblyInfo.cs
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\MovieReservation.Application.csproj.CoreCompileInputs.cache
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\MovieReservation.Application.sourcelink.json
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\MovieRes.63C15A41.Up2Date
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\MovieReservation.Application.dll
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\refint\MovieReservation.Application.dll
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\MovieReservation.Application.pdb
+C:\Backend\MovieReservation\MovieReservation.Application\obj\Debug\net8.0\ref\MovieReservation.Application.dll
