@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MovieReservation.API/MovieReservation.API.csproj" />
+  <Project Path="MovieReservation.Application/MovieReservation.Application.csproj" />
+  <Project Path="MovieReservation.Domain/MovieReservation.Domain.csproj" />
+  <Project Path="MovieReservation.Infrastructure/MovieReservation.Infrastructure.csproj" />
+</Solution>
